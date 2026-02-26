@@ -65,7 +65,7 @@ with left_column:
     """)
 
     st.header("🎓 Parcours Académique")
-    st.write("**2024 - Présent :** 2ème année de Licence en Géomatique")
+    st.write("**2026 Présent :** 2ème année en Géomatique")
     st.write("**2024 :** Baccalauréat")
     st.write("**2020 :** Brevet de Fin d'Études Moyennes (BFEM)")
 
